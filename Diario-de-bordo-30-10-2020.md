@@ -12,6 +12,6 @@ Para um primeiro projeto, as coisas até que estão caminhando bem, mas vale res
 **-> OPCIONAIS <-**
 
 1.  _pull to refresh para atualização dos dados ou algo similar_
-2. _Arrumar layout para mais de um dispositivo
+2. _Arrumar layout para mais de um dispositivo_
 
 #### Nota: Conforme surgir mais coisas, vou acrescentando...
